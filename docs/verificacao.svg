@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 914 463" width="914" height="463" role="img" aria-label="Teste de conectividade com uma falha e a dica do que fazer" font-family="Cascadia Mono,Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14" xml:space="preserve">
+<rect width="914" height="463" rx="9" fill="#0c0c0c"/><path d="M0 34V9a9 9 0 0 1 9-9h896a9 9 0 0 1 9 9v25z" fill="#2b2b2b"/>
+<text x="16" y="22" fill="#cccccc" font-size="12.5">Administrador: Painel de Suporte da TI - RECEPCAO-01</text>
+<text x="16.0" y="58" fill="#3a96dd" textLength="537.6" lengthAdjust="spacingAndGlyphs">================================================================</text>
+<text x="32.8" y="77" fill="#61d6d6" textLength="226.8" lengthAdjust="spacingAndGlyphs">[9] Testes de conectividade</text>
+<text x="16.0" y="96" fill="#3a96dd" textLength="537.6" lengthAdjust="spacingAndGlyphs">================================================================</text>
+<text x="32.8" y="115" fill="#cccccc" textLength="697.2" lengthAdjust="spacingAndGlyphs">Testar também um host/IP específico (servidor, sistema da empresa)? [ENTER = pular]</text>
+<text x="32.8" y="153" fill="#16c60c" textLength="420.0" lengthAdjust="spacingAndGlyphs">[ OK  ] Ping Gateway (192.168.0.1)  1 ms, perda 0%</text>
+<text x="32.8" y="172" fill="#ff6b78" textLength="420.0" lengthAdjust="spacingAndGlyphs">[FALHA] Ping Domínio (empresa.local)  sem resposta</text>
+<text x="32.8" y="191" fill="#16c60c" textLength="420.0" lengthAdjust="spacingAndGlyphs">[ OK  ] Ping DNS Google (8.8.8.8)  14 ms, perda 0%</text>
+<text x="32.8" y="210" fill="#16c60c" textLength="453.6" lengthAdjust="spacingAndGlyphs">[ OK  ] Ping DNS Cloudflare (1.1.1.1)  14 ms, perda 0%</text>
+<text x="32.8" y="229" fill="#16c60c" textLength="361.2" lengthAdjust="spacingAndGlyphs">[ OK  ] Ping google.com.br  14 ms, perda 0%</text>
+<text x="32.8" y="248" fill="#16c60c" textLength="294.0" lengthAdjust="spacingAndGlyphs">[ OK  ] Resolução de DNS (internet)</text>
+<text x="32.8" y="267" fill="#16c60c" textLength="210.0" lengthAdjust="spacingAndGlyphs">[ OK  ] HTTPS (porta 443)</text>
+<text x="16.0" y="305" fill="#ff6b78" textLength="386.4" lengthAdjust="spacingAndGlyphs">==============================================</text>
+<text x="41.2" y="324" fill="#ff6b78" textLength="336.0" lengthAdjust="spacingAndGlyphs">ATENÇÃO: 1 verificação(ões) com problema</text>
+<text x="16.0" y="343" fill="#ff6b78" textLength="386.4" lengthAdjust="spacingAndGlyphs">==============================================</text>
+<text x="32.8" y="381" fill="#ff6b78" textLength="369.6" lengthAdjust="spacingAndGlyphs">- Ping Domínio (empresa.local)  sem resposta</text>
+<text x="49.6" y="400" fill="#f9f1a5" textLength="848.4" lengthAdjust="spacingAndGlyphs">O que fazer: PC não alcança o servidor: confira DNS (deve ser o do servidor) e a VPN/link da unidade.</text>
+<text x="32.8" y="438" fill="#cccccc" textLength="294.0" lengthAdjust="spacingAndGlyphs">Pressione ENTER para voltar ao menu</text>
+</svg>

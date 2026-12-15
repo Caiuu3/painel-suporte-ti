@@ -1,0 +1,6 @@
+# O .cmd precisa ficar em CRLF no repositorio e no ZIP: com LF o cmd se perde nos rotulos
+*.cmd -text
+*.ps1 -text
+*.md text eol=lf
+*.yml text eol=lf
+*.svg text eol=lf

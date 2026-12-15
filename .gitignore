@@ -1,0 +1,9 @@
+# O que o painel gera ou usa do lado do .cmd nunca vai para o repositorio
+Logs/
+Coletas/
+Inventario/
+Ferramentas/
+Fontes/
+*.dmp
+*.evtx
+*.zip
